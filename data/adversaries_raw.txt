@@ -124,7 +124,7 @@ Spinning Serpent - Action: Mark a Stress to make an attack against all targets w
 Spitter - Action: Spend a Fear to introduce a d6 Spitter Die. When the Snake is in the spotlight, roll this die. On a result of 5 or higher, all targets in front of the Snake within Far range must succeed on an Agility Reaction Roll or take 1d4 physical damage. The Snake can take the spotlight a second time this GM turn.
 HARRIER
 Tier 1 Standard
-A nimble fi ghter armed with javelins.
+A nimble fighter armed with javelins.
 Motives & Tactics: Flank, harry, kite, profi t
 Difficulty: 12 | Thresholds: 5/9 | HP: 3 | Stress: 3
 ATK: +1 | Javelin: Close | 1d6+2 phy
@@ -266,15 +266,15 @@ Magical Reflection - Reaction: When the Elemental takes damage from an attack wi
 Momentum - Reaction: When the Elemental makes a successful attack against a PC, you gain a Fear.
 MINOR FIRE ELEMENTAL
 Tier 1 Solo
-A living flame the size of a large bonfi re.
+A living flame the size of a large bonfire.
 Motives & Tactics: Encircle enemies, grow in size, intimidate,
-start fi res
+start fires
 Difficulty: 13 | Thresholds: 7/15 | HP: 9 | Stress: 3
 ATK: +3 | Elemental Blast: Far | 1d10+4 mag
 FEATURES
 Relentless (2) - Passive: The Elemental can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.
 Scorched Earth - Action: Mark a Stress to choose a point within Far range. The ground within Very Close range of that point immediately bursts into flames. All creatures within this area must make an Agility Reaction Roll. Targets who fail take 2d8 magic damage from the flames. Targets who succeed take half damage.
-Explosion - Action: Spend a Fear to erupt in a fi ery explosion. Make an attack against all targets within Close range. Targets the Elemental succeeds against take 1d8 magic damage and are knocked back to Far range.
+Explosion - Action: Spend a Fear to erupt in a fiery explosion. Make an attack against all targets within Close range. Targets the Elemental succeeds against take 1d8 magic damage and are knocked back to Far range.
 Consume Kindling - Reaction: Three times per scene, when the Elemental moves onto objects that are highly flammable, consume them to clear a HP or a Stress.
 Momentum - Reaction: When the Elemental makes a successful attack against a PC, you gain a Fear.
 MINOR DEMON
@@ -288,7 +288,7 @@ ATK: +3 | Claws: Melee | 1d8+6 phy
 FEATURES
 Relentless (2) - Passive: The Demon can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.
 All Must Fall - Passive: When a PC rolls a failure with Fear while within Close range of the Demon, they lose a Hope.
-Hellfi re - Action: Spend a Fear to rain down hellfi re within Far range. All targets within the area must make an Agility Reaction Roll. Targets who fail take 1d20+3 magic damage. Targets who succeed take half damage.
+Hellfire - Action: Spend a Fear to rain down hellfire within Far range. All targets within the area must make an Agility Reaction Roll. Targets who fail take 1d20+3 magic damage. Targets who succeed take half damage.
 Reaper - Reaction: Before rolling damage for the Demon's attack, you can mark a Stress to gain a bonus to the damage roll equal to the Demon's current number of marked HP.
 Momentum - Reaction: When the Demon makes a successful attack against a PC, you gain a Fear.
 GREEN OOZE
@@ -325,12 +325,12 @@ RED OOZE
 Tier 1 Skulk
 A moving mound of translucent flaming red slime.
 Motives & Tactics: Camouflage, consume and multiply, ignite,
-start fi res
+start fires
 Difficulty: 10 | Thresholds: 6/11 | HP: 5 | Stress: 3
 ATK: +1 | Ooze Appendage: Melee | 1d8+3 mag
 Experience: Camouflage +3
 FEATURES
-Creeping Fire - Passive: The Ooze can only move within Very Close range as their normal movement. They light any flammable object they touch on fi re.
+Creeping Fire - Passive: The Ooze can only move within Very Close range as their normal movement. They light any flammable object they touch on fire.
 Ignite - Action: Make an attack against a target within Very Close range. On a success, the target takes 1d8 magic damage and is Ignited until they're extinguished with a successful Finesse Roll (14). While Ignited, the target takes 1d4 magic damage when they make an action roll.
 Split - Reaction: When the Ooze has 3 or more HP marked, you can spend a Fear to split them into two Tiny Red Oozes (with no marked HP or Stress). Immediately spotlight both of them.
 TINY RED OOZE
@@ -564,7 +564,7 @@ Overwhelm - Reaction: When the Zombies mark HP from an attack within Melee range
 ARCHER SQUADRON
 Tier 2 Horde (2/HP)
 A group of trained archers bearing massive bows.
-Motives & Tactics: Stick together, survive, volley fi re
+Motives & Tactics: Stick together, survive, volley fire
 Difficulty: 13 | Thresholds: 8/16 | HP: 4 | Stress: 3
 ATK: +0 | Longbow: Far | 2d6+3 phy
 FEATURES
@@ -615,7 +615,7 @@ ATK: +2 | Slam: Melee | 2d6+3 phy
 Experience: Camouflage +2
 FEATURES
 Relentless (2) - Passive: The Box can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.
-Randomized Tactics - Action: Mark a Stress and roll a d6. The Box uses the corresponding move: 1. Mana Beam. The Box fi res a searing beam. Make an attack against a target within Far range. On a success, deal 2d10+2 magic damage. 2. Fire Jets. The Box shoots into the air, spinning and releasing jets of flame. Make an attack against all targets within Close range. Targets the Box succeeds against take 2d8 physical damage. 3. Trample. The Box rockets around erratically. Make an attack against all PCs within Close range. Targets the Box succeeds against take 1d6+5 physical damage and are Vulnerable until their next roll with Hope. 4. Shocking Gas. The Box sprays out a silver gas sparking with lightning. All targets within Close range must succeed on a Finesse Reaction Roll or mark 3 Stress. 5. Stunning Clap. The Box leaps and their sides clap, creating a small sonic boom. All targets within Very Close range must succeed on a Strength Reaction Roll or become Vulnerable until the cube is defeated. 6. Psionic Whine. The Box releases a cluster of mechanical bees whose buzz rattles mortal minds. All targets within Close range must succeed on a Presence Reaction Roll or take 2d4+9 direct magic damage.
+Randomized Tactics - Action: Mark a Stress and roll a d6. The Box uses the corresponding move: 1. Mana Beam. The Box fires a searing beam. Make an attack against a target within Far range. On a success, deal 2d10+2 magic damage. 2. Fire Jets. The Box shoots into the air, spinning and releasing jets of flame. Make an attack against all targets within Close range. Targets the Box succeeds against take 2d8 physical damage. 3. Trample. The Box rockets around erratically. Make an attack against all PCs within Close range. Targets the Box succeeds against take 1d6+5 physical damage and are Vulnerable until their next roll with Hope. 4. Shocking Gas. The Box sprays out a silver gas sparking with lightning. All targets within Close range must succeed on a Finesse Reaction Roll or mark 3 Stress. 5. Stunning Clap. The Box leaps and their sides clap, creating a small sonic boom. All targets within Very Close range must succeed on a Strength Reaction Roll or become Vulnerable until the cube is defeated. 6. Psionic Whine. The Box releases a cluster of mechanical bees whose buzz rattles mortal minds. All targets within Close range must succeed on a Presence Reaction Roll or take 2d4+9 direct magic damage.
 Overcharge - Reaction: Before rolling damage for the Box's attack, you can mark a Stress to add a d6 to the damage roll. Additionally, you gain a Fear.
 Death Quake - Reaction: When the Box marks their last HP, the magic powering them ruptures in an explosion of force. All targets within Close range must succeed on an Instinct Reaction Roll or take 2d8+1 magic damage.
 CHAOS SKULL
@@ -661,7 +661,7 @@ Shadow Shackles - Action: Spend a Fear and choose a point within Far range. All 
 Fear Is Fuel - Reaction: Twice per scene, when a PC rolls a failure with Fear, clear a Stress.
 DEMONIC HOUND PACK
 Tier 2 Horde (1/HP)
-Unnatural hounds lit from within by hellfi re.
+Unnatural hounds lit from within by hellfire.
 Motives & Tactics: Cause fear, consume flesh, please masters
 Difficulty: 15 | Thresholds: 11/23 | HP: 6 | Stress: 3
 ATK: +0 | Claws and Fangs: Melee | 2d8+2 phy
@@ -746,7 +746,7 @@ Bloody Reprisal - Reaction: When the Brawler marks 2 or more HP from an attack w
 Momentum - Reaction: When the Brawler makes a successful attack against a PC, you gain a Fear.
 GIANT RECRUIT
 Tier 2 Minion
-A giant fi ghter wearing borrowed armor.
+A giant fighter wearing borrowed armor.
 Motives & Tactics: Batter, make a living, overwhelm, terrify
 Difficulty: 13 | Thresholds: None | HP: 1 | Stress: 2
 ATK: +1 | Warhammer: Very Close | 5 phy
@@ -826,7 +826,7 @@ Everyone Has a Price - Action: Spend a Fear to oﬀ er a target a dangerous barg
 The Best Muscle Money Can Buy - Action: Once per scene, mark a Stress to summon 1d4+1 Tier 1 adversaries, who appear at Far range, to enforce the Baron's will.
 MINOTAUR WRECKER
 Tier 2 Bruiser
-A massive bull-headed fi rbolg with a quick temper.
+A massive bull-headed firbolg with a quick temper.
 Motives & Tactics: Consume, gore, navigate, overpower, pursue
 Diﬃ culty: 16 | Thresholds: 14/27 | HP: 7 | Stress: 5
 ATK: +2 | Battleaxe: Very Close | 2d8+5 phy
@@ -837,7 +837,7 @@ Charging Bull - Action: Mark a Stress to charge through a group within Close ran
 Gore - Action: Make an attack against a target within Very Close range, moving the Minotaur into Melee range of them. On a success, deal 2d8 direct physical damage.
 MORTAL HUNTER
 Tier 2 Leader
-An undead fi gure wearing a heavy leather coat, with searching eyes
+An undead figure wearing a heavy leather coat, with searching eyes
 and a casually cruel demeanor.
 Motives & Tactics: Devour, hunt, track
 Diﬃ culty: 16 | Thresholds: 15/27 | HP: 6 | Stress: 4
@@ -894,7 +894,7 @@ Captive Audience - Passive: If the Siren makes a standard attack against a targe
 Enchanting Song - Action: Spend a Fear to sing a song that affects all targets within Close range. Targets must succeed on an Instinct Reaction Roll or become Entranced until they mark 2 Stress. Other Sirens within Close range of the target can mark a Stress to each add a +1 bonus to the Difficulty of the reaction roll. While Entranced, a target can't act and is Vulnerable.
 SPECTRAL ARCHER
 Tier 2 Ranged
-A ghostly fi ghter with an ethereal bow, unable to move on while their
+A ghostly fighter with an ethereal bow, unable to move on while their
 charge is vulnerable.
 Motives & Tactics: Move through solid objects, stay out of the
 fray, rehash old battles
@@ -919,7 +919,7 @@ Hold Fast - Reaction: When the Captain's Spectral allies are forced to make a re
 Momentum - Reaction: When the Captain makes a successful attack against a PC, you gain a Fear.
 SPECTRAL GUARDIAN
 Tier 2 Standard
-A ghostly fi ghter with spears and swords, anchored by duty.
+A ghostly fighter with spears and swords, anchored by duty.
 Motives & Tactics: Move through solid objects, protect treasure,
 rehash old battles
 Difficulty: 15 | Thresholds: 7/15 | HP: 4 | Stress: 3
@@ -1071,7 +1071,7 @@ Grow Saplings - Action: Spend a Fear to grow three Treant Sapling Minions, who a
 We Are All One - Reaction: When an ally dies within Close range, you can spend a Fear to clear 2 HP and 2 Stress as the fallen ally's life force is returned to the forest.
 ELEMENTAL SPARK
 Tier 3 Minion
-A blazing mote of elemental fi re.
+A blazing mote of elemental fire.
 Motives & Tactics: Blast, consume, gain mass
 Difficulty: 15 | Thresholds: None | HP: 1 | Stress: 1
 ATK: +0 | Bursts of Fire: Close | 5 mag
@@ -1159,7 +1159,7 @@ Difficulty: 17 | Thresholds: 22/40 | HP: 7 | Stress: 4
 ATK: +2 | Branch: Very Close | 3d8+2 phy
 Experience: Forest Knowledge +3
 FEATURES
-Just a Tree - Passive: Before they make their first attack in a fi ght or after they become Hidden, the Treant is indistinguishable from other trees until they next act or a PC succeeds on an Instinct Roll to identify them.
+Just a Tree - Passive: Before they make their first attack in a fight or after they become Hidden, the Treant is indistinguishable from other trees until they next act or a PC succeeds on an Instinct Roll to identify them.
 Seed Barrage - Action: Mark a Stress and make an attack against up to three targets within Close range, pummeling them with giant acorns. Targets the Treant succeeds against take 2d10+5 physical damage.
 Take Root - Action: Mark a Stress to Root the Treant in place. The Treant is Restrained while Rooted, and can end this effect instead of moving while they are spotlighted. While Rooted, the Treant has resistance to physical damage.
 TREANT SAPLING
@@ -1221,7 +1221,7 @@ VAULT GUARDIAN TURRET
 Tier 3 Ranged
 A massive living turret with reinforced armor and twelve piston-
 driven mechanical legs.
-Motives & Tactics: Concentrate fi re, lock down, mark, protect
+Motives & Tactics: Concentrate fire, lock down, mark, protect
 Difficulty: 16 | Thresholds: 20/32 | HP: 5 | Stress: 4
 ATK: +3 | Magitech Cannon: Far | 3d10+3 mag
 FEATURES
@@ -1249,7 +1249,7 @@ Momentum - Reaction: When the Dragon makes a successful attack against a PC, you
 ARCH-NECROMANCER
 Tier 4 Leader
 A decaying mage adorned in dark, tattered robes.
-Motives & Tactics: Corrupt, decay, flee to fi ght another day,
+Motives & Tactics: Corrupt, decay, flee to fight another day,
 resurrect
 Difficulty: 21 | Thresholds: 33/66 | HP: 9 | Stress: 8
 ATK: +6 | Necrotic Blast: Far | 4d12+8 mag
@@ -1278,7 +1278,7 @@ Difficulty: 19 | Thresholds: 26/42 | HP: 6 | Stress: 5
 ATK: +4 | Corrupted Staff : Far | 4d6+10 mag
 Experience: Ancient Knowledge +2
 FEATURES
-Conflagration - Action: Spend a Fear to unleash an all-consuming fi restorm and make an attack against all targets within Close range. Targets the Sorcerer succeeds against take 2d10+6 direct magic damage.
+Conflagration - Action: Spend a Fear to unleash an all-consuming firestorm and make an attack against all targets within Close range. Targets the Sorcerer succeeds against take 2d10+6 direct magic damage.
 Nightmare Tableau - Action: Mark a Stress to trap a target within Far range in a powerful illusion of their worst fears. While trapped, the target is Restrained and Vulnerable until they break free, ending both conditions, with a successful Instinct Roll.
 Slippery - Reaction: When the Sorcerer takes damage from an attack, they can teleport up to Far range.
 Shackles of Guilt - Reaction: Countdown (Loop 2d6). When the Sorcerer is in the spotlight for the first time, activate the countdown. When it triggers, all targets within Far range become Vulnerable and must mark a Stress as they relive their greatest regrets. A target can break free from their regret with a successful Presence or Strength Roll. When a PC fails to break free, they lose a Hope.
@@ -1317,10 +1317,10 @@ Momentum - Reaction: When the Undefeated Champion makes a successful attack agai
 Doombringer - Reaction: When a target marks HP from an attack by the Undefeated Champion, all PCs within Far range of the target lose a Hope.
 HALLOWED ARCHER
 Tier 4 Ranged
-Spirit soldiers with sanctifi ed bows.
-Motives & Tactics: Focus fi re, obey, reposition, volley
+Spirit soldiers with sanctified bows.
+Motives & Tactics: Focus fire, obey, reposition, volley
 Difficulty: 19 | Thresholds: 25/45 | HP: 3 | Stress: 2
-ATK: +4 | Sanctifi ed Longbow: Far | 4d8+8 phy
+ATK: +4 | Sanctified Longbow: Far | 4d8+8 phy
 FEATURES
 Punish the Guilty - Passive: The Archer deals double damage to targets marked Guilty by a High Seraph.
 Divine Volley - Action: Mark a Stress to make a standard attack against up to three targets.
@@ -1385,7 +1385,7 @@ Motives & Tactics: Demolish, devour, undermine
 Difficulty: 19 | Thresholds: 35/71 | HP: 7 | Stress: 5
 ATK: +2d4 | Massive Pseudopod: Very Close | 4d6+13 mag
 FEATURES
-Chaotic Form - Passive: When the Abomination attacks, roll 2d4 and use the result as their attack modifi er.
+Chaotic Form - Passive: When the Abomination attacks, roll 2d4 and use the result as their attack modifier.
 Disorienting Presence - Passive: When a target takes damage from the Abomination, they must make an Instinct Reaction Roll. On a failure, they gain disadvantage on their next action roll and you gain a Fear.
 Reality Quake - Action: Spend a Fear to rattle the edges of reality within Far range of the Abomination. All targets within that area must succeed on a Knowledge Reaction Roll or become Unstuck from reality until the end of the scene. When an Unstuck target spends Hope or marks Armor Slots, HP, or Stress, they must double the amount spent or marked.
 Unreal Form - Reaction: When the Abomination takes damage, reduce it by 1d20. If the Abomination marks 1 or fewer Hit Points from a successful attack against them, you gain a Fear.
@@ -1599,7 +1599,7 @@ Tier 1 Horde (4/HP)
 A cluster of small, strange creatures wearing armor fashioned from
 trash and stolen housewares.
 Motives & Tactics: Ambush, celebrate a little too early, hit and
-run, infi ght, sabotage, sow chaos
+run, infight, sabotage, sow chaos
 Difficulty: 12 | Thresholds: 5/11 | HP: 3 | Stress: 2
 ATK: +1 | Tailor's Shears: Melee | 1d8+2 phy
 Experience: Traps +3
@@ -1608,7 +1608,7 @@ Horde (1d4+1) - Passive: When the Warband has marked half or more of its HP, its
 Cowardly - Reaction: When the Warband marks its last Stress or an allied Leader is defeated, roll a d6. On a result of 2 or lower, the Warband flees the scene.
 HARPY
 Tier 1 Skulk
-A fi erce and foul-smelling bird with an eight-foot wingspan and the
+A fierce and foul-smelling bird with an eight-foot wingspan and the
 upper body and face of a human.
 Motives & Tactics: Defend nest, drop enemies from a great
 height, maraud from the air, screech incessantly
@@ -1779,7 +1779,7 @@ Experience: Vigilance +3
 FEATURES
 Hand of Glory - Passive: When the Candlemaker appears, place 5 tokens on this stat block. Remove a token whenever the Candlemaker marks a HP. While this stat block has 1 or more tokens on it, the Candlemaker is Hidden.
 Torchbearer - Passive: The light of the Candlemaker's Hand of Glory inspires bloodlust in their allies. While this stat block has 1 or more tokens on it, each Redcap adversary within Close range gains a +1 bonus to their damage rolls.
-Dance in the Flames - Action: Spend a token from this stat block. The Candlemaker conjures a ball of fi re on a group of PCs within Far range. Each target must make an Agility Reaction Roll. Targets who fail take 2d10 magic damage. Targets who succeed take half damage.
+Dance in the Flames - Action: Spend a token from this stat block. The Candlemaker conjures a ball of fire on a group of PCs within Far range. Each target must make an Agility Reaction Roll. Targets who fail take 2d10 magic damage. Targets who succeed take half damage.
 REDCAP SKINNER
 Tier 1 Minion
 A cat-sized fey creature wielding a straight razor and wearing a
@@ -1910,13 +1910,13 @@ BASILISK
 Tier 2 Standard
 A six-legged monitor lizard that has the head of a vulture, a spiked
 backbone, and a petrifying gaze.
-Motives & Tactics: Move slow and steady, savor petrifi ed prey,
+Motives & Tactics: Move slow and steady, savor petrified prey,
 turn everyone to stone, watch and wait
 Difficulty: 14 | Thresholds: 8/19 | HP: 4 | Stress: 4
 ATK: +1 | Jaws & Claws: Melee | 2d6+4 phy
 FEATURES
-Petrify - Action: Spend a Fear to force a PC within Far range to make an Instinct Reaction Roll. On a success, the target marks a Stress. On a failure, the target becomes Stiff . If the target is already Stiff , they become Petrifi ed. While Stiff , the PC must mark a Stress each time they act until they take a rest or the Basilisk is defeated. While Petrifi ed, the PC can't act. The Petrifi ed condition can be cleared only by applying Basilisk saliva to the target.
-CRONCH! - Action: Mark a Stress to have the Basilisk chomp down on a Petrifi ed PC within Melee range. The target must make a death move.
+Petrify - Action: Spend a Fear to force a PC within Far range to make an Instinct Reaction Roll. On a success, the target marks a Stress. On a failure, the target becomes Stiff . If the target is already Stiff , they become Petrified. While Stiff , the PC must mark a Stress each time they act until they take a rest or the Basilisk is defeated. While Petrified, the PC can't act. The Petrified condition can be cleared only by applying Basilisk saliva to the target.
+CRONCH! - Action: Mark a Stress to have the Basilisk chomp down on a Petrified PC within Melee range. The target must make a death move.
 BERSERKER ALPHA
 Tier 2 Leader
 A veteran commander who quaff s magic elixirs to change into a
@@ -1935,7 +1935,7 @@ Tier 2 Standard
 A raging warrior who imbibes ritualistic concoctions to enhance their
 form with aspects of a predatory beast.
 Motives & Tactics: Coordinate with packmates, dance around the
-fi re, howl at the moon
+fire, howl at the moon
 Difficulty: 13 | Thresholds: 9/18 | HP: 4 | Stress: 3
 ATK: +1 | Tooth & Claw: Melee | 2d10 phy
 Experience: Hunt +3
@@ -2108,7 +2108,7 @@ Maddening Cacophony - Action: Mark a Stress to force each PC within Very Close r
 FOWLBEAR
 Tier 2 Bruiser
 A grizzly bear with a feathery hide and the head of a giant goose.
-Motives & Tactics: Drive prey into an ambush, fi ght to the death,
+Motives & Tactics: Drive prey into an ambush, fight to the death,
 hunt in pairs
 Difficulty: 15 | Thresholds: 14/28 | HP: 7 | Stress: 4
 ATK: +3 | Goose Teeth & Bear Claws: Very Close | 2d12+2 phy
@@ -2329,7 +2329,7 @@ Difficulty: 15 | Thresholds: 7/15 | HP: 4 | Stress: 3
 ATK: +1 | Sickle: Melee | 2d6+1 phy
 Experience: Birds +2, Fields +2
 FEATURES
-Made of Straw - Passive: The Scarecrow has resistance to physical damage but takes double damage from fi re.
+Made of Straw - Passive: The Scarecrow has resistance to physical damage but takes double damage from fire.
 Terror Vision - Action: Spend a Fear to have the Scarecrow lock eyes with a PC within Very Close range, dealing 2d8 magic damage and making them Vulnerable until they roll with Hope.
 SPRITE
 Tier 2 Minion
@@ -2434,7 +2434,7 @@ The Weight of Opulence - Action: Spend a Fear to turn the Catrin's gaze toward t
 Expensive Failure - Reaction: When a PC within Melee range fails an action roll, you can mark a Stress to have the Catrin brazenly steal a handful of gold from them.
 CHIMERA
 Tier 3 Bruiser
-A giant fi re-breathing monster that has a lion's head, a goat's body,
+A giant fire-breathing monster that has a lion's head, a goat's body,
 and a serpent's tail.
 Motives & Tactics: Play with food, prowl territory, slay cattle
 Difficulty: 17 | Thresholds: 22/40 | HP: 9 | Stress: 5
@@ -2539,7 +2539,7 @@ Hellsong - Action: Spend 2 Fear to have the Shadow King's mount unleash a spine-
 Air Support - Reaction: Three times per scene, you can spend a Fear to have an ally within Far range reroll a failed attack with advantage.
 FIRE TITAN
 Tier 3 Solo
-An armor-clad goliath who has ash-gray skin and fi ery hair and
+An armor-clad goliath who has ash-gray skin and fiery hair and
 wields a masterwork greatsword crafted in their own smithy.
 Motives & Tactics: Act valorously, make war, think tactically
 Difficulty: 18 | Thresholds: 19/35 | HP: 10 | Stress: 5
@@ -2623,7 +2623,7 @@ Paralyzing Tail Spike - Action: Mark a Stress to make an attack roll against a t
 Locking Jaws - Reaction: When the Manticore succeeds on a standard attack against a target within Melee range, you can mark a Stress to lock their jaws onto the target, making the target Restrained and Vulnerable until they escape with a successful Strength Roll (19).
 NIGHT CHILDREN
 Tier 3 Horde (2/HP)
-A teeming assortment of nocturnal fi ends under the thrall of an
+A teeming assortment of nocturnal fiends under the thrall of an
 ancient evil.
 Motives & Tactics: Carry victims back to master, overrun
 settlements, slither through shadow
@@ -2657,7 +2657,7 @@ ATK: +4 | Fire Bolt: Very Far | 3d10+3 mag
 Experience: Bright +4, Legendary +3
 FEATURES
 Purifying Aura - Passive: Any PC who takes an action within the Phoenix's Melee range can spend a Hope to purify themself in its healing warmth, clearing a HP or a Stress and all conditions.
-Fireseed - Reaction: The Phoenix bleeds magic fi re. When the Phoenix marks a HP, summon one Minor Fire Elemental within Very Close range.
+Fireseed - Reaction: The Phoenix bleeds magic fire. When the Phoenix marks a HP, summon one Minor Fire Elemental within Very Close range.
 Resurrection - Evolution: When the Phoenix is defeated, it becomes a cloud of ash that blows away to reveal a Smoldering Egg. The Egg is immune to all damage and has a heat aura that deals 3d4 direct magic damage to anyone who touches it. The Egg hatches into a new Phoenix, with all HP and Stress cleared, in 7 days.
 PLESIOSAURUS
 Tier 3 Standard
@@ -2701,7 +2701,7 @@ Devour - Action: Make an attack against a target within Melee range. On a succes
 Hungry, Not Stupid - Reaction: When the Sandwyrm marks half its HP or Swallows a creature, roll a d6. On a result of 3 or lower, the Sandwyrm retreats to safety.
 SHAPESHIFTING FIEND
 Tier 3 Social
-An evil entity who impersonates a trusted fi gure.
+An evil entity who impersonates a trusted figure.
 Motives & Tactics: Impersonate, sow discord, tempt betrayal
 Difficulty: 17 | Thresholds: 20/32 | HP: 4 | Stress: 8
 ATK: +3 | Hidden Blade: Melee | 3d8+3 phy
@@ -2778,7 +2778,7 @@ FEATURES
 Relentless (3) - Passive: The Vampire Lord can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight them.
 Midnight Heart - Passive: Long-Term Countdown (6). The Vampire Lord keeps their heart hidden in a safe place. If it's destroyed, the Vampire Lord dies. Otherwise, when the Vampire Lord is defeated, activate the countdown. It ticks down each time the PCs fi nish a long rest. When it triggers, the Vampire Lord revives within Close range of the heart with all HP and Stress cleared.
 Terrifying - Passive: When the Vampire Lord makes a successful attack roll, all PCs within Close range lose a Hope, and you gain a Fear.
-Unleash Hellfi re - Action: Mark a Stress to have the Vampire Lord momentarily conjure 1d4 bursts of hellfi re within Far range. Each burst deals 3d6 magic damage to each target within Very Close range. If a target takes damage from multiple bursts, combine the damage.
+Unleash Hellfire - Action: Mark a Stress to have the Vampire Lord momentarily conjure 1d4 bursts of hellfire within Far range. Each burst deals 3d6 magic damage to each target within Very Close range. If a target takes damage from multiple bursts, combine the damage.
 Resurgence - Reaction: When a PC within Very Close range rolls with Hope, you can spend a Fear to clear a HP or a Stress.
 Melt into Shadow - Reaction: When a PC would deal damage to the Vampire Lord, you can spend a Fear to roll a d6. On a result of 5 or higher, negate the damage, then teleport the Vampire Lord to a point within Far range.
 Hellwing - Evolution: When the Vampire Lord marks half their HP, they transform into the Hellwing: a towering, demonic bat creature. They gain the "On Crimson Wings" and "Blood Bath" features and replace their standard attack with the following standard attack: Claws: Close | 3d12+6 phy
@@ -2822,7 +2822,7 @@ ATK: +2 | Teeth & Claws: Very Close | 3d8+5 phy
 Experience: Death from Above +4
 FEATURES
 Double Strike - Action: Mark a Stress to have the Wyvern make two standard attacks. If both attacks succeed against the same target, combine the damage.
-Terrifying Shriek - Action: Spend a Fear to have the Wyvern let out a spine-chilling screech. All creatures within Far range are Terrifi ed until they succeed on a Presence Roll (18) to clear the condition or the Wyvern is defeated. While Terrifi ed, a PC doesn't gain a Hope when they roll with Hope.
+Terrifying Shriek - Action: Spend a Fear to have the Wyvern let out a spine-chilling screech. All creatures within Far range are Terrified until they succeed on a Presence Roll (18) to clear the condition or the Wyvern is defeated. While Terrified, a PC doesn't gain a Hope when they roll with Hope.
 Clutch - Reaction: When the Wyvern makes a successful attack against a PC, you can spend a Fear to have the Wyvern Restrain the target in its claws until the PC succeeds on a Strength Roll (18) or the Wyvern takes Major or greater damage. While Restrained in this way, the PC has disadvantage on attack rolls.
 YOUNG FIRE DRAGON
 Tier 3 Solo
@@ -3085,7 +3085,7 @@ HARBINGER OF WAR
 Tier 4 Bruiser
 A warrior clad in black armor and a horned helmet and bearing a
 bloody banner.
-Motives & Tactics: Destroy utterly, fi ght honorably, relish combat,
+Motives & Tactics: Destroy utterly, fight honorably, relish combat,
 shield-bash, strike powerfully
 Difficulty: 21 | Thresholds: 40/70 | HP: 9 | Stress: 4
 ATK: +5 | Battle Axe: Very Close | 4d20 phy
@@ -3107,7 +3107,7 @@ Experience: Magic +2, Night Stalker +2
 FEATURES
 Ill Omen - Passive: When a PC within Close range makes an action roll, their Fear Die gains a bonus equal to the amount of Fear you have.
 Witch Barrier - Passive: The Owl Witch has resistance to magic damage.
-Voice Mimicry - Action: Spend a Fear to have the Owl Witch beckon with the voice of a beloved fi gure to a creature within earshot. The target must succeed on an Instinct Reaction Roll or move up to Far range toward the Owl Witch.
+Voice Mimicry - Action: Spend a Fear to have the Owl Witch beckon with the voice of a beloved figure to a creature within earshot. The target must succeed on an Instinct Reaction Roll or move up to Far range toward the Owl Witch.
 Nightmare Stare - Action: Spend a Fear to have the Owl Witch Afflict a PC within Far range with waking nightmares unless the target succeeds on a Knowledge Reaction Roll. While Afflicted, the target can't clear HP or Stress. The condition is cleared when another PC uses a downtime move to comfort the Afflicted creature.
 Visions of a Violent End - Reaction: When the Owl Witch is targeted by an attack, you can spend a Fear to force the attacker to make a Presence Reaction Roll. On a failure, they must mark 1d4 Stress as their mind is flooded with harrowing imagery.
 RUBY DRAGON
@@ -3121,7 +3121,7 @@ Experience: Mountains +4
 FEATURES
 Relentless (3) - Passive: The Dragon can be spotlighted up to three times per GM turn. Spend Fear as usual to spotlight it.
 Fearsome - Passive: When the Dragon succeeds on an attack against a PC or a PC within Far range fails an action roll, you gain a Fear.
-Melting Breath - Action: Mark a Stress to have the Dragon unleash a blast of fi re on all PCs in front of it within Close range. Each target must succeed on an Agility Reaction Roll or take 4d12+10 magic damage and mark an Armor Slot without gaining its benefi ts (they can still use armor to reduce the damage).
+Melting Breath - Action: Mark a Stress to have the Dragon unleash a blast of fire on all PCs in front of it within Close range. Each target must succeed on an Agility Reaction Roll or take 4d12+10 magic damage and mark an Armor Slot without gaining its benefi ts (they can still use armor to reduce the damage).
 Volcanic Fissure - Action: Spend a Fear to have the Dragon snap its tail against the ground, opening a lava rift that flows over the area within Close range. Each PC within that area must make an Agility Reaction Roll. Targets who succeed immediately move out of the area. Targets who fail take 4d8+5 magic damage. Until the Dragon is defeated, a creature who enters the area takes 4d8+5 magic damage.
 Hot-Blooded - Reaction: When a creature makes a successful attack against the Dragon within Very Close range, the Dragon's blood erupts from the wound and burns the attacker, forcing them to mark an Armor Slot. If they can't mark an Armor Slot, they mark 1d4 HP.
 SEVERED SHADOW
@@ -3147,7 +3147,7 @@ ATK: +8 | Wing Strike: Close | 4d12+10 phy
 Experience: Omnipotence +10, Be Not Afraid +5
 FEATURES
 Relentless (4) - Passive: Adonix can be spotlighted up to four times per GM turn. Spend Fear as usual to spotlight them.
-Elemental Archon - Action: Mark a Stress to roll a d4. Adonix activates the corresponding effect: 1. Fire Beam. Adonix manifests a beam of elemental fi re with a Very Close width from themself to the edge of the battlefield. Each target in the beam's path must make an Agility Reaction Roll. Targets who fail take Severe damage. Targets who succeed take Minor damage. 2. Thunderclap. All creatures within Far range must mark a Stress and become Vulnerable until they succeed on an attack roll or the Demiurge is defeated. 3. Lightning Bolt. Make an attack against a target within Very Far range, dealing 4d8 magic damage on a success. If all results are even, make the same attack against a different target, repeating the cycle until you roll an odd result or run out of targets. 4. Ice Storm. Each PC within Close range must succeed on a Strength Reaction Roll or mark 1d4 Stress and become Restrained until they spend a Hope to escape.
+Elemental Archon - Action: Mark a Stress to roll a d4. Adonix activates the corresponding effect: 1. Fire Beam. Adonix manifests a beam of elemental fire with a Very Close width from themself to the edge of the battlefield. Each target in the beam's path must make an Agility Reaction Roll. Targets who fail take Severe damage. Targets who succeed take Minor damage. 2. Thunderclap. All creatures within Far range must mark a Stress and become Vulnerable until they succeed on an attack roll or the Demiurge is defeated. 3. Lightning Bolt. Make an attack against a target within Very Far range, dealing 4d8 magic damage on a success. If all results are even, make the same attack against a different target, repeating the cycle until you roll an odd result or run out of targets. 4. Ice Storm. Each PC within Close range must succeed on a Strength Reaction Roll or mark 1d4 Stress and become Restrained until they spend a Hope to escape.
 Alpha to Omega - Evolution: When Adonix is defeated, they resurrect in Omega form with all HP and Stress cleared. Each PC within Very Far range must succeed on a Presence Reaction Roll or lose a Hope. You gain a Fear for each Hope lost in this way. Adonix gains the following features in this form:
 Forsaken - Action: Spend a Fear to choose a PC and activate a Forsaken Countdown (1d8) for them. It ticks down when Adonix is spotlighted. When it triggers, the PC must mark all their HP. The countdown ends if Adonix takes Severe damage. You can have only one Forsaken Countdown active at a time.
 Armageddon - Reaction: When Adonix is defeated again, they unleash a reality storm that shakes the realms to their foundations. Roll a d6. On a result of 5-6, each PC must make a death move.
@@ -3182,16 +3182,16 @@ Venom Surge - Reaction: When the Water Mother makes a successful standard attack
 WYRMFIEND
 Tier 4 Minion
 A reptilian biped created by mysterious and ancient dragon magic.
-Wyrmfi ends exist more as extensions of their draconic master's will
+Wyrmfiends exist more as extensions of their draconic master's will
 than as individual beings.
 Motives & Tactics: Hold the line, sacrifice, serve, swarm
 Difficulty: 17 | Thresholds: None | HP: 1 | Stress: 1
 ATK: +3 | Weapons from the Hoard: Melee | 11 phy
 Experience: Dragon Bond +2
 FEATURES
-Minion (13) - Passive: The Wyrmfi end is defeated when it takes any damage. For every 13 damage a PC deals to the Wyrmfi end, the PC defeats an additional Minion within range the attack would succeed against.
+Minion (13) - Passive: The Wyrmfiend is defeated when it takes any damage. For every 13 damage a PC deals to the Wyrmfiend, the PC defeats an additional Minion within range the attack would succeed against.
 Venomous Bite - Action: Spend a Fear to make an attack against a PC within Melee range. On a success, deal 4d4+4 physical damage and Poison the target until they succeed on a Strength Roll (20). While Poisoned, the target must roll a d6 before they make an action roll. On a result of 4 or lower, the target must mark a Stress.
-Group Attack - Action: Spend a Fear to choose a target and spotlight all Wyrmfi ends within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 11 physical damage each. Combine this damage.
+Group Attack - Action: Spend a Fear to choose a target and spotlight all Wyrmfiends within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 11 physical damage each. Combine this damage.
 WYRMLINGS
 Tier 4 Horde (3/HP)
 A clutch of newly hatched dragons. As newborns, they're furious,
