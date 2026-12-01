@@ -44,13 +44,27 @@ srd_consumables = []
 with open('data/srd_consumables.csv', mode='r', encoding='utf-8') as file:
   data = csv.DictReader(file)
   for index, row in enumerate(data):
-    srd_consumables.append('Consumable("' + '", "'.join(list(row.values())) + '", ' + str(index + 1) + ')')
+    working_row = 'Consumable('
+    for value in list(row.values()):
+      if not value.isdigit():
+        working_row += f'"{value}", '
+      else:
+        working_row += f'{value}, '
+    working_row += str(index + 1) + ')'
+    srd_consumables.append(working_row)
 
 hf_consumables = []
 with open('data/hf_consumables.csv', mode='r', encoding='utf-8') as file:
   data = csv.DictReader(file)
   for index, row in enumerate(data):
-    hf_consumables.append('Consumable("' + '", "'.join(list(row.values())) + '", ' + str(index + 1) + ')')
+    working_row = 'Consumable('
+    for value in list(row.values()):
+      if not value.isdigit():
+        working_row += f'"{value}", '
+      else:
+        working_row += f'{value}, '
+    working_row += str(index + 1) + ')'
+    hf_consumables.append(working_row)
 
 with open('weapons.py', mode='w') as file:
   file.write('class Weapon:\n')
@@ -118,9 +132,10 @@ with open('items.py', mode='w') as file:
 
 with open('consumables.py', mode='w') as file:
   file.write('class Consumable:\n')
-  file.write('  def __init__(self, name, description, roll):\n')
+  file.write('  def __init__(self, name, description, price, roll):\n')
   file.write('    self.name = name\n')
   file.write('    self.description = description\n')
+  file.write('    self.price = price\n')
   file.write('    self.roll = roll\n')
   file.write('\n')
   file.write('  def __str__(self):\n')
