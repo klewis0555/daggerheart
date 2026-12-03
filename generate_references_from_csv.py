@@ -32,13 +32,27 @@ srd_items = []
 with open('data/srd_items.csv', mode='r', encoding='utf-8') as file:
   data = csv.DictReader(file)
   for index, row in enumerate(data):
-    srd_items.append('Item("' + '", "'.join(list(row.values())) + '", ' + str(index + 1) + ')')
+    working_row = 'Item('
+    for value in list(row.values()):
+      if not value.isdigit():
+        working_row += f'"{value}", '
+      else:
+        working_row += f'{value}, '
+    working_row += str(index + 1) + ')'
+    srd_items.append(working_row)
 
 hf_items = []
 with open('data/hf_items.csv', mode='r', encoding='utf-8') as file:
   data = csv.DictReader(file)
   for index, row in enumerate(data):
-    hf_items.append('Item("' + '", "'.join(list(row.values())) + '", ' + str(index + 1) + ')')
+    working_row = 'Item('
+    for value in list(row.values()):
+      if not value.isdigit():
+        working_row += f'"{value}", '
+      else:
+        working_row += f'{value}, '
+    working_row += str(index + 1) + ')'
+    hf_items.append(working_row)
 
 srd_consumables = []
 with open('data/srd_consumables.csv', mode='r', encoding='utf-8') as file:
